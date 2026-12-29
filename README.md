@@ -1,96 +1,116 @@
+<div align="center">
+
+<img src="logo.png" width="120" alt="MSH Fishing Helper logo">
+
 # 🎣 MSH Fishing Helper
 
-أداة تساعدك في لعبة الصيد المصغرة: تكشف الدوائر وتحرك الماوس عليها وتتجنب دوائر **X**. رمي الصنارة يبقى بيدك.
+### Cast your rod. Let the helper do the rest.
 
-**Made By: MSH**
+[![Download](https://img.shields.io/badge/⬇️_Download-Latest_version-8b5cf6?style=for-the-badge)](../../releases/latest)
 
-> ⚠️ استخدام الماكرو قد يخالف قوانين Roblox أو اللعبة، وممكن يسبب حظر حسابك. استخدامه على مسؤوليتك.
+![Version](https://img.shields.io/badge/version-8.0-22d3ee)
+![Platform](https://img.shields.io/badge/platform-Windows-0078D6)
+![Game](https://img.shields.io/badge/game-Roblox-f43f5e)
+
+[✨ Features](#-features) • [🚀 Get started](#-get-started) • [🎮 Controls](#-controls) • [🛠️ Help](#️-help)
+
+</div>
 
 ---
 
-## البدء السريع
+## ✨ Features
 
-1. شغّل `MSH_Fishing_Helper.exe` ووافق على صلاحية المسؤول.
-2. أول مرة يطلع لك **Device ID**. انسخه وأرسله لـ MSH.
-3. بعد ما يضيفك تنفتح الواجهة لحالها (أو اضغط `Check now`).
-4. اختر وضع التصوير، ثم ارمِ الصنارة واضغط **Start**.
+| | |
+|:---:|---|
+| 🎯 | **Auto fishing**: hovers every circle and dodges the ❌ ones |
+| 🖱️ | **3 mouse styles**: Instant, Fast or Smooth |
+| 🖥️ | **3 capture modes**: game window, entire screen or your own areas |
+| 🐠 | **Fish filter**: keep only the fish you want |
+| 🔁 | **Auto re-equip**: gets the rod ready after each catch |
+| 📊 | **Stats and history**: see everything you've caught |
+| 📌 | **Compact mode** and always on top |
+| 🐢 | **Low-end PC mode** for slower computers |
+| 🔄 | **Automatic updates** |
 
-> يحتاج البرنامج اتصال إنترنت للتحقق من التفعيل.
+### 🐟 Fish types
 
-## الأزرار
+⚪ Junk  •  ⚪ Common  •  🔵 Rare  •  🟡 Legendary  •  🔴 Fabled
 
-| الزر | الوظيفة |
-|---|---|
-| `Start` (F4) | يبدأ أو يكمل الجلسة |
-| `Pause` (F5) | إيقاف مؤقت |
-| `End` | ينهي الجلسة ويعرض الملخص ثم يقفل البرنامج |
+---
 
-أزرار التشغيل والإيقاف تقدر تغيرها من داخل البرنامج.
+## 🚀 Get started
 
-**إيقاف طارئ:** ثبّت الماوس أعلى يسار الشاشة قرابة ثانية.
+**1️⃣ Download** `MSH_Fishing_Helper.exe` from [**Releases**](../../releases/latest). No installation needed.
 
-## أوضاع التصوير
+**2️⃣ Run it** and allow administrator access.
 
-| الوضع | متى تستخدمه |
-|---|---|
-| `Window` | تختار نافذة Roblox. هذا الأنسب غالباً. |
-| `Entire screen` | يدور على بار الصيد في أي مكان بالشاشة الرئيسية. |
-| `Areas` | يصيد الدوائر داخل المناطق اللي تحددها فقط (لين 8). |
+**3️⃣ Activate:** copy your **Device ID** and send it to **MSH**.
 
-في `Edit areas`: اسحب لمنطقة جديدة، اسحب من داخلها لتحريكها، من المربع الأبيض لتغيير حجمها، وكليك يمين للحذف. `Enter` للحفظ و `Esc` للإلغاء.
+**4️⃣ Open Roblox** and keep the game visible.
 
-## الإعدادات
+**5️⃣ Press Start**, cast your rod, and relax 😎
 
-| الخيار | الشرح |
-|---|---|
-| `Time on each circle` | أقل = أسرع. زده إذا اللعبة تفوّت دوائر. |
-| `Detection strictness` | قلله إذا ما يكشف دوائر، وزده إذا يكشف أشياء غلط. |
-| `Only run while fishing` | الماوس يتحرك وقت ظهور بار الصيد فقط. خله مفعّل. |
-| `Instant` / `Fast` / `Smooth` | طريقة حركة الماوس. |
-| `Low-end PC mode` | أخف على الأجهزة الضعيفة. |
+> [!NOTE]
+> You need a Windows PC, an internet connection and a licence from MSH.
 
-## فلتر السمك
+> [!TIP]
+> If Windows SmartScreen appears, check that you downloaded the file from this page, then choose **More info → Run anyway**.
 
-علّم على الأنواع اللي تبيها. إذا ظهر غيرها يلغي الصيد، وترمي الصنارة من جديد.
+---
 
-| لون الأيقونة | النوع |
-|---|---|
-| ⚪ رمادي | Junk |
-| ⬜ أبيض | Common |
-| 🔵 أزرق | Rare |
-| 🟡 أصفر | Legendary |
-| 🔴 أحمر | Fabled |
+## 🎮 Controls
 
-- `Identify fish at`: نسبة امتلاء البار اللي يتحدد عندها النوع (0 = من البداية).
-- `Fish check`: أقل = أسرع، أكثر = أدق.
+| Action | Key |
+|---|:---:|
+| ▶️ Start / Resume | <kbd>F4</kbd> |
+| ⏸️ Pause | <kbd>F5</kbd> |
+| 🛑 Emergency stop | Hold the mouse in the **top-left corner** |
 
-## إعادة تجهيز الصنارة (Re-equip)
+*You can change the Start and Pause keys inside the app.*
 
-- حدد رقم الصنارة في شريط الأدوات.
-- `Re-equip after a catch`: يعيد تجهيزها بعد ظهور `You caught`.
-- `Delay after catch`: كم ينتظر بعد الإشعار.
-- `Switch speed`: الفاصل بين الضغطتين.
-- `Any green message`: أي إشعار أخضر يعتبره صيد (ممكن تتأثر بإشعارات الكوينز).
+---
 
-## أيقونات الأعلى
+## 🛠️ Help
 
-مرر الماوس على أي أيقونة ويطلع لك اسمها: تثبيت النافذة فوق، حفظ الإعدادات، الوضع المصغر، والإبلاغ عن مشكلة.
+<details>
+<summary>🎯 <b>Circles are missed or ignored</b></summary><br>
 
-## حل المشاكل
+Raise **Time on each circle** if the game misses them. Lower **Detection strictness** if the app ignores some.
+</details>
 
-| المشكلة | الحل |
-|---|---|
-| F4 / F5 ما تشتغل | شغّل البرنامج بصلاحية المسؤول. |
-| ما يكشف شي | خل نافذة اللعبة ظاهرة (مو Minimized) وما يغطيها شي. |
-| يفوّت دوائر | قلل `Detection strictness` أو زد `Time on each circle`. |
-| العداد ناقص | تأكد إن إشعار `You caught` ظاهر وما يغطيه شي. |
-| طلع `Fishing Check` | حله بنفسك، البرنامج ما يحله. |
-| أي مشكلة ثانية | اضغط **Report a problem** وأرسل الملف لـ MSH. راجع اللقطة قبل الإرسال لأنها ممكن تحتوي معلومات خاصة. |
+<details>
+<summary>❓ <b>The mouse goes to wrong spots</b></summary><br>
 
-## التحديثات
+Raise **Detection strictness**.
+</details>
 
-البرنامج يحدّث نفسه عند التشغيل إذا فيه إصدار أحدث.
+<details>
+<summary>🐠 <b>The fish filter is slow or cancels the wrong fish</b></summary><br>
 
-## تنبيه
+For faster cancelling, set **Identify fish at** to 0 and **Fish check** to 1. If the wrong fish gets cancelled, raise **Fish check**.
+</details>
 
-هذي نسخة خاصة بك ومربوطة بجهازك. لا تعيد نشرها.
+<details>
+<summary>🔁 <b>The rod is not re-equipped</b></summary><br>
+
+Check that the rod key matches your hotbar slot, or turn on **Any green message**.
+</details>
+
+<details>
+<summary>🐢 <b>The app feels slow</b></summary><br>
+
+Turn on **Low-end PC mode** or use **Window** mode.
+</details>
+
+🛟 **Still stuck?** Press the life ring button in the app. It saves a report with a screenshot, log and settings. Nothing is sent automatically, so check it and send it to MSH.
+
+---
+
+> [!WARNING]
+> Use at your own risk. Automation tools may break Roblox or game rules and can lead to account restrictions.
+
+<div align="center">
+
+**Made with 💜 by MSH**
+
+</div>
