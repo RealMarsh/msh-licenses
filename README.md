@@ -12,7 +12,7 @@
 ![Platform](https://img.shields.io/badge/platform-Windows-0078D6)
 ![Game](https://img.shields.io/badge/game-Roblox-f43f5e)
 
-[✨ Features](#-features) • [🚀 Get started](#-get-started) • [🎮 Controls](#-controls) • [🛠️ Help](#️-help)
+[✨ Features](#-features) • [🚀 Get started](#-get-started) • [🎮 Controls](#-controls) • [🛠️ Help](#️-help) • [💬 Contact](#-contact)
 
 </div>
 
@@ -44,7 +44,7 @@
 
 **2️⃣ Run it** and allow administrator access.
 
-**3️⃣ Activate:** copy your **Device ID** and send it to **MSH**.
+**3️⃣ Activate:** copy your **Device ID** and send it to me on [**Discord**](#-contact).
 
 **4️⃣ Open Roblox** and keep the game visible.
 
@@ -102,7 +102,29 @@ Check that the rod key matches your hotbar slot, or turn on **Any green message*
 Turn on **Low-end PC mode** or use **Window** mode.
 </details>
 
-🛟 **Still stuck?** Press the life ring button in the app. It saves a report with a screenshot, log and settings. Nothing is sent automatically, so check it and send it to MSH.
+🛟 **Still stuck?** Press the life ring button in the app. It saves a report with a screenshot, log and settings. Nothing is sent automatically, so check it and send it to me on [**Discord**](#-contact).
+
+---
+
+## 💬 Contact
+
+For **activation**, **renewal** or **problems**, add me on Discord:
+
+<div align="center">
+
+![Discord](https://img.shields.io/badge/Discord-.18-5865F2?style=for-the-badge&logo=discord&logoColor=white)
+
+**marsh.**
+
+</div>
+
+Username (copy it):
+
+```
+.18
+```
+
+When you message me, include your **Device ID**.
 
 ---
 
