@@ -10,7 +10,7 @@
 
 [![Download](https://img.shields.io/badge/⬇️_Download-Latest_version-8b5cf6?style=for-the-badge)](../../releases/latest)
 
-![Version](https://img.shields.io/badge/version-9.0.3-22d3ee)
+![Version](https://img.shields.io/badge/version-9.0.4-22d3ee)
 ![Platform](https://img.shields.io/badge/platform-Windows-0078D6)
 ![Game](https://img.shields.io/badge/game-Roblox-f43f5e)
 
@@ -31,7 +31,7 @@
 
 ---
 
-## 🆕 What's new in 9.0.3
+## 🆕 What's new in 9.0.4
 
 ### 🔥 Highlights
 
@@ -39,11 +39,12 @@
 |:---:|---|
 | 🧩 | **Auto Fishing Check** 👑: the check shows up, the app answers it. Picture, word or sum. If it cannot, the mouse stops and you are called |
 | 💬 | **Fishing Check on Discord** 👑: away from the PC? The check comes to your phone in a private message. Press a number or type the word, and you are done |
+| 🆘 | **Check SOS** 👑: asleep? A friend in the Discord help channel can answer the check for you |
 | 🔁 | **Auto rejoin** 👑: if a check is about to run out, the app rejoins in time, so an unanswered check never costs you a penalty |
 | 💰 | **Coins counter**: the session's coins, the rate per hour and the exact price of every bag, in the app, in History and in compact mode |
 | ⏱️ | **Check timer**: the small window flashes a minute before each 30-minute Fishing Check, so you are never surprised |
 
-### ✅ Also in 9.0.3
+### ✅ Also in 9.0.4
 
 - 🎣 **Rod finder**: keep the rod in any hotbar slot from 1 to 10 and the app follows it, at any window size
 - 🎯 **Smarter casting**: the points follow the pond, even after you change the graphics quality or the water's colour. A spot the game refuses is skipped at once, and the next cast goes out right after each catch
@@ -141,6 +142,14 @@ Turn on **Answer the Fishing Check by itself** in the **Session** tab and keep R
 2. Join the MSH Discord server, open the channel **#link-yourfish-here** and type **/link** with the code the app shows.
 3. Allow direct messages from the server (right-click the server, Privacy Settings).
 4. Turn on **Send the check to my Discord**. When a check comes, the bot sends it to you in a private message: press the number of the right picture or answer, or press **Type the word** and type it.
+
+### 🆘 Check SOS 👑
+
+Asleep or away and a check comes? Turn on **Check SOS** in the **Session** tab. The app reads a short note first, then posts the check in the channel **#sleepy-fisher-needs-a-hero** of the MSH Discord server. Anyone there can press the right number (or type the word), and the app clicks it for you. Use it only when you are away, and turn it off when you are back.
+
+### 🧠 It keeps getting smarter 👑
+
+Nothing to set up: the Fishing Check gets better over time on its own, so new PCs understand the checks faster.
 
 ### 🔁 Auto rejoin *(Ultimate)*
 
